@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#1f6b4a">
+  <title>Duka POS</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icon.svg">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header><h1>Duka POS</h1><button id="status" data-act="shop" aria-label="Sync status and settings"></button></header>
+  <main id="view"></main>
+  <dialog id="dlg"></dialog>
+  <nav>
+    <button data-v="sell">Sell</button>
+    <button data-v="stock">Stock <i id="badge"></i></button>
+    <button data-v="credit">Credit</button>
+    <button data-v="today">Today</button>
+    <button data-v="settings">Settings</button>
+  </nav>
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>

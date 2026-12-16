@@ -1,0 +1,16 @@
+{
+  "name": "duka-pos",
+  "version": "2.0.0",
+  "description": "Offline-first, multi-currency, multi-language POS and inventory PWA for small shops worldwide, with credit (deni) tracking, tax, receipts and mobile-money hooks",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node --test",
+    "build:sw": "node scripts/build-sw.js"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["pos", "pwa", "offline-first", "inventory", "mpesa", "africa", "mobile-money"],
+  "license": "MIT",
+  "dependencies": { "express": "^4.19.2" }
+}

@@ -1,0 +1,52 @@
+:root{--bg:#edf1ec;--card:#fff;--ink:#1b2a22;--mute:#5f6f66;--green:#1f6b4a;--ochre:#b27a0c;--brick:#b23a2e;--line:#d3dcd5}
+@media (prefers-color-scheme:dark){:root{--bg:#121a15;--card:#1c2620;--ink:#e6eee8;--mute:#9baba1;--green:#5cc08f;--ochre:#e0a526;--brick:#ef7a6c;--line:#2d3a32}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 "Segoe UI",system-ui,sans-serif;padding:56px 0 72px}
+header{position:fixed;top:0;left:0;right:0;height:56px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;background:var(--green);color:#fff;z-index:5}
+h1{font-size:1.15rem;margin:0}
+h2{font-size:1.05rem;margin:20px 0 8px}
+#status{background:rgba(255,255,255,.18);color:#fff;border:0;border-radius:99px;padding:6px 12px;font-size:.85rem}
+#status.off{background:var(--ochre)}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:1;padding:16px 4px;border:0;background:none;color:var(--mute);font-size:.95rem;font-weight:600}
+nav button.on{color:var(--green);box-shadow:inset 0 3px var(--green)}
+#badge{font-style:normal;background:var(--ochre);color:#fff;border-radius:99px;padding:1px 7px;font-size:.75rem}
+#badge:empty{display:none}
+main{max-width:720px;margin:0 auto;padding:12px 16px}
+button{font:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--ochre);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
+.item{display:flex;flex-direction:column;gap:2px;text-align:left;padding:12px;background:var(--card);border:1px solid var(--line);border-radius:10px;color:var(--ink)}
+.item:active{transform:scale(.98)}
+.item:disabled{opacity:.45}
+.item span{color:var(--green);font-weight:700}
+.item small,.mute{color:var(--mute)}
+.low{color:var(--ochre)!important;font-weight:700}
+.owe{color:var(--brick);font-weight:700}
+.banner{background:var(--card);border-left:5px solid var(--ochre);padding:10px 12px;border-radius:6px;margin-bottom:12px}
+.cart{margin-top:16px;padding:14px 16px 16px;background:var(--card);border-radius:4px;font-family:"Courier New",monospace;border-bottom:3px dashed var(--line)}
+.cart .row,.row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 0}
+.cart .row button,.pill{border:1px solid var(--line);background:none;color:var(--ink);border-radius:6px;padding:2px 10px}
+.pill.on{background:var(--green);color:#fff;border-color:var(--green)}
+.total{font-size:1.3rem;font-weight:700;border-top:2px solid var(--ink);margin-top:8px;padding-top:8px}
+.go{width:100%;margin-top:12px;padding:14px;border:0;border-radius:8px;background:var(--green);color:#fff;font-weight:700;font-size:1rem}
+form{display:grid;grid-template-columns:1fr 1fr;gap:8px;background:var(--card);padding:12px;border-radius:10px}
+form input,select{padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;width:100%}
+form .wide,form button{grid-column:1/-1}
+form button{padding:12px;border:0;border-radius:8px;background:var(--green);color:#fff;font-weight:700}
+.list{background:var(--card);border-radius:10px;padding:4px 12px}
+.list .row{border-bottom:1px solid var(--line)}.list .row:last-child{border:0}
+.list .row div:first-child{flex:1}
+.empty{color:var(--mute);padding:16px 0}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stat{background:var(--card);padding:12px;border-radius:10px}.stat b{display:block;font-size:1.25rem}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.searchrow{display:flex;gap:8px;margin-bottom:10px}.searchrow input{flex:1;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:inherit}
+.wrap{flex-wrap:wrap;justify-content:flex-start}
+label{display:block;font-size:.85rem;color:var(--mute)}label.pill{display:inline-block;cursor:pointer;color:var(--ink)}
+form label.check{display:flex;align-items:center;gap:8px;align-self:end}form label.check input{width:auto}
+dialog{border:0;border-radius:6px;padding:16px;max-width:92vw;background:var(--card);color:var(--ink)}dialog::backdrop{background:rgba(0,0,0,.5)}
+dialog pre{font:14px/1.4 "Courier New",monospace;margin:0 0 12px;white-space:pre-wrap}
+.scanner{position:fixed;inset:0;background:#000;z-index:20;display:flex;flex-direction:column}.scanner video{flex:1;width:100%;object-fit:cover}
+nav button{font-size:.8rem}
+@media print{body>*:not(dialog){display:none}dialog{position:static;box-shadow:none}dialog .row{display:none}}

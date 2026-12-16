@@ -1,0 +1,11 @@
+services:
+  duka:
+    build: .
+    ports: ["3000:3000"]
+    env_file: [.env]
+    environment:
+      DATA_FILE: /data/duka.json
+    volumes: ["duka-data:/data"]
+    restart: unless-stopped
+volumes:
+  duka-data:

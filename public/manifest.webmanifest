@@ -1,0 +1,10 @@
+{
+  "name": "Duka POS",
+  "short_name": "Duka",
+  "description": "Sales, stock and deni for your shop, even without internet",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#edf1ec",
+  "theme_color": "#1f6b4a",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
